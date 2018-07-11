@@ -1,7 +1,22 @@
 ## Welcome to Metrics.NET
 
+
+
+
+
+
+
+
+
 ###  This repository has started a new life on [github.com/Recognos/Metrics.NET](https://github.com/Recognos/Metrics.NET) #
 Use this repo for reference only!
+
+
+
+
+
+
+
 
 [![Build status](https://ci.appveyor.com/api/projects/status/m6ng7uml4wqm3ni2)](https://ci.appveyor.com/project/etishor/metrics-net)
 [![Mono Build Status](https://api.travis-ci.org/etishor/Metrics.NET.svg)](https://travis-ci.org/etishor/Metrics.NET)
